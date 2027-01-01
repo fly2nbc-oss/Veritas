@@ -16,8 +16,8 @@ categories = ["gui"]
 # Without `accesskit`: the Linux AT-SPI stack pulls in quick-xml 0.30 (RUSTSEC-2026-0194/0195).
 # Without `default_fonts` (added on Windows only, see below) and without `links`: that would pull
 # in `webbrowser`, `url` and the ICU data; the links in "Über Veritas" are opened by `open`.
-eframe = { version = "0.37.0", default-features = false, features = ["clipboard", "glow", "persistence", "wayland", "x11"] }
-egui = "0.37.0"
+eframe = { version = "0.38.1", default-features = false, features = ["clipboard", "glow", "persistence", "wayland", "x11"] }
+egui = "0.38.1"
 # PNG des Screenshot-Modus (`src/screenshot.rs`). Kommt ohnehin über eframe; nur PNG.
 image = { version = "0.25.10", default-features = false, features = ["png"] }
 jiff = "1.0.1"
